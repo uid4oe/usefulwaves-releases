@@ -20,8 +20,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 - Quick Actions combine typed and spoken instructions. If Apply detects a changed selection, you can still edit, copy, or save your rewrite.
 - Clearing meeting notes keeps the transcript available for copying and handoff. Large meetings avoid rebuilding the transcript while you type in Notes.
 - Format a saved QA summary from the toolbar, even when the title has focus.
-- Opening a note or reviewed brief in a desktop app preserves anything you copied during the handoff.</description><pubDate>Wed, 02 Dec 2026 15:31:59 +0100</pubDate><sparkle:version>36</sparkle:version><sparkle:shortVersionString>0.0.36</sparkle:shortVersionString><sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion><sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements><enclosure url="https://github.com/uid4oe/usefulwaves-releases/releases/download/v0.0.36/usefulwaves-0.0.36.dmg" length="6028198" type="application/octet-stream" sparkle:edSignature="AECCZobXBWPfHJot11v0Jz5gbZWNWTiGiPCd0zLdbf5jW/jf3IA6KvZJ2BxMuWgjUlva1TmyHNsVcTK8aHrZDg=="></enclosure></item></channel>
+- Opening a note or reviewed brief in a desktop app preserves anything you copied during the handoff.</description><pubDate>Wed, 02 Dec 2026 15:31:59 +0100</pubDate><sparkle:version>36</sparkle:version><sparkle:shortVersionString>0.0.36</sparkle:shortVersionString><sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion><sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements><enclosure url="https://github.com/uid4oe/usefulwaves-releases/releases/download/v0.0.36/usefulwaves-0.0.36.dmg" length="6028198" type="application/octet-stream" sparkle:edSignature="AECCZobXBWPfHJot11v0Jz5gbZWNWTiGiPCd0zLdbf5jW/jf3IA6KvZJ2BxMuWgjUlva1TmyHNsVcTK8aHrZDg=="></enclosure></item><item><title>usefulwaves 0.0.37</title><description>Open a saved meeting or QA review and start editing immediately. The summary, sections, and checkboxes live in one document.
+
+- Meetings can draft a factual summary, decisions, and open questions from the transcript. QA reviews group narration and evidence by topic.
+- Check a box, rewrite a paragraph, or use Refine on the original recording. Your changes save while a summary runs.
+- Open Transcript or Sources to check the original words, timestamps, selections, and screenshots.
+- Large notes and recordings open in Codex or Claude with a usefulwaves MCP reference. Add your own request before sending.
+- Recording handoffs and Markdown exports preserve the saved document and its source references.
+- Meeting and QA overlays use smaller button labels. Add Screenshot takes up less space.</description><pubDate>Wed, 02 Dec 2026 18:04:46 +0100</pubDate><sparkle:version>37</sparkle:version><sparkle:shortVersionString>0.0.37</sparkle:shortVersionString><sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion><sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements><enclosure url="https://github.com/uid4oe/usefulwaves-releases/releases/download/v0.0.37/usefulwaves-0.0.37.dmg" length="5869275" type="application/octet-stream" sparkle:edSignature="3pm2rJOYh43sQm+EZr6MlmYSKZVB2kEkq/mse1dfGXZWRLEdOdrCu5cirmP4kCgf0bBSPlOjc1OJME8wzwF9Dw=="></enclosure></item></channel>
 </rss><!-- sparkle-signatures:
-edSignature: qo6mS5xIbOQpkuwd//zQU0b5QbQWpRxR0gJxds6LAuGIILWgu3qsYXUi9hNqH4/1SBRn/HCGm//jbhlqUF9/Cw==
-length: 4327
+edSignature: OBk6SNyDBrhOJNpmyX0sZb47IgNYqt4Gncp4arjI9R0WCjRbwy1kPVnag+WGTlTTIimHhqAemeWHMok4U7CqBQ==
+length: 5758
 -->
