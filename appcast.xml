@@ -13,8 +13,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 - See the original wording that matched a Dictation History search, and whether a failed dictation was later pasted or saved.
 - Copy just the meeting tasks or review topics you select, including tracked edits. Saved topics keep their headings and evidence.
 - Keep handwritten meeting notes in Markdown exports after recovering late audio.
-- Keep Quick Action text editable after a failed save and retry interrupted recording preparation with the selected AI provider.</description><pubDate>Wed, 02 Dec 2026 11:46:23 +0100</pubDate><sparkle:version>35</sparkle:version><sparkle:shortVersionString>0.0.35</sparkle:shortVersionString><sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion><sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements><enclosure url="https://github.com/uid4oe/usefulwaves-releases/releases/download/v0.0.35/usefulwaves-0.0.35.dmg" length="6029149" type="application/octet-stream" sparkle:edSignature="8WyQTlcb35rB3WxML5wrc3LFUuPbCS3VxmaxxvDxibtT+kWCqoWqLjQ7LynMc8EOmlQZH89zXDMROMReKIj3AA=="></enclosure></item></channel>
+- Keep Quick Action text editable after a failed save and retry interrupted recording preparation with the selected AI provider.</description><pubDate>Wed, 02 Dec 2026 11:46:23 +0100</pubDate><sparkle:version>35</sparkle:version><sparkle:shortVersionString>0.0.35</sparkle:shortVersionString><sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion><sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements><enclosure url="https://github.com/uid4oe/usefulwaves-releases/releases/download/v0.0.35/usefulwaves-0.0.35.dmg" length="6029149" type="application/octet-stream" sparkle:edSignature="8WyQTlcb35rB3WxML5wrc3LFUuPbCS3VxmaxxvDxibtT+kWCqoWqLjQ7LynMc8EOmlQZH89zXDMROMReKIj3AA=="></enclosure></item><item><title>usefulwaves 0.0.36</title><description>Track meeting tasks and QA topics from the recording. The first checkmark saves a linked capture. Reopen it from either place.
+
+- Edit prepared work directly from a meeting. Open Refine beside the proposal to change it with an instruction.
+- Review recovered dictation before pasting or saving it.
+- Quick Actions combine typed and spoken instructions. If Apply detects a changed selection, you can still edit, copy, or save your rewrite.
+- Clearing meeting notes keeps the transcript available for copying and handoff. Large meetings avoid rebuilding the transcript while you type in Notes.
+- Format a saved QA summary from the toolbar, even when the title has focus.
+- Opening a note or reviewed brief in a desktop app preserves anything you copied during the handoff.</description><pubDate>Wed, 02 Dec 2026 15:31:59 +0100</pubDate><sparkle:version>36</sparkle:version><sparkle:shortVersionString>0.0.36</sparkle:shortVersionString><sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion><sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements><enclosure url="https://github.com/uid4oe/usefulwaves-releases/releases/download/v0.0.36/usefulwaves-0.0.36.dmg" length="6028198" type="application/octet-stream" sparkle:edSignature="AECCZobXBWPfHJot11v0Jz5gbZWNWTiGiPCd0zLdbf5jW/jf3IA6KvZJ2BxMuWgjUlva1TmyHNsVcTK8aHrZDg=="></enclosure></item></channel>
 </rss><!-- sparkle-signatures:
-edSignature: +zo6v1AlLG/EGSEK4/xuiWkHn0aXIEp6AZxd3BOO3VfjjKpsfT7dWJasBJj3sELbt72DoLw23hhab6tVhReGAA==
-length: 2918
+edSignature: qo6mS5xIbOQpkuwd//zQU0b5QbQWpRxR0gJxds6LAuGIILWgu3qsYXUi9hNqH4/1SBRn/HCGm//jbhlqUF9/Cw==
+length: 4327
 -->
