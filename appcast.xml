@@ -10,8 +10,14 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 Older recordings no longer show another meeting’s progress card. Home and the active meeting keep their recording controls.
 
 Trash now protects recordings and Thinking Sets with unsaved edits from permanent deletion. Full-size screenshot previews match the workspace theme.
-</description><pubDate>Thu, 17 Dec 2026 22:08:29 +0100</pubDate><sparkle:version>66</sparkle:version><sparkle:shortVersionString>0.1.13</sparkle:shortVersionString><sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion><sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements><enclosure url="https://github.com/uid4oe/usefulwaves-releases/releases/download/v0.1.13/usefulwaves-0.1.13.dmg" length="7708241" type="application/octet-stream" sparkle:edSignature="n/xzhl5ZrnH0y5VkzM1VU0oCZn2HXS0bE8TDp+ON8RRI3ydjPBZm8jO3cGNA+n5ZtTJ9zHnDcC8qpeRC9kaOBQ=="></enclosure></item></channel>
+</description><pubDate>Thu, 17 Dec 2026 22:08:29 +0100</pubDate><sparkle:version>66</sparkle:version><sparkle:shortVersionString>0.1.13</sparkle:shortVersionString><sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion><sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements><enclosure url="https://github.com/uid4oe/usefulwaves-releases/releases/download/v0.1.13/usefulwaves-0.1.13.dmg" length="7708241" type="application/octet-stream" sparkle:edSignature="n/xzhl5ZrnH0y5VkzM1VU0oCZn2HXS0bE8TDp+ON8RRI3ydjPBZm8jO3cGNA+n5ZtTJ9zHnDcC8qpeRC9kaOBQ=="></enclosure></item><item><title>usefulwaves 0.1.14</title><description>Dictation, Quick Actions, and text insertion are more reliable across terminals, chat apps, browsers, and floating launchers. Clipboard handling now protects large or slow clipboards during copy and paste, and Quick Actions work cleanly inside usefulwaves itself.
+
+Meeting and QA review recording now writes audio checkpoints off the live capture thread and uses a lock-free system audio buffer. Interrupted recordings recover cleanly after macOS sleep, audio format changes, or truncated part metadata, and QA screenshot text recognition runs in the background without blocking capture.
+
+Library search scales better for large collections with faster short queries, scoped MCP filtering, and delta updates for fresh edits. Obsidian exports now rewrite screenshot links reliably, detect existing vaults automatically, and open exported notes directly.
+
+AI processing, local MCP connections, and app startup and Quit review handling include targeted reliability, memory, and logging improvements.</description><pubDate>Fri, 25 Dec 2026 19:27:18 +0100</pubDate><sparkle:version>67</sparkle:version><sparkle:shortVersionString>0.1.14</sparkle:shortVersionString><sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion><sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements><enclosure url="https://github.com/uid4oe/usefulwaves-releases/releases/download/v0.1.14/usefulwaves-0.1.14.dmg" length="7318913" type="application/octet-stream" sparkle:edSignature="9mwfSU4KIAjB0zN2un1mroid3kJxbsDCJaEBrssquoJsjJXCYB/8NMzDVaPyuLVesHtcOHSJl+HDgGCGBX4lCg=="></enclosure></item></channel>
 </rss><!-- sparkle-signatures:
-edSignature: Vti5h4A/u08RAJzwzsBgdNSg84V1ZP5VL+yhpC48J0aun51jChhJQzC3oew7yb2hnvc5fCbN78QBsVQVSh6WBw==
-length: 1800
+edSignature: rNq5AQRyfp3fBtBBtxqXPJSkXWISTa06NYH4nNVXaT3UqsZWZgA+mS/n1/Uw2ihXaoK9QZY6yY7krERjyGbHBg==
+length: 3434
 -->
