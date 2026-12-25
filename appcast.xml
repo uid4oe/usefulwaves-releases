@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+  <channel>
+    <title>usefulwaves updates</title>
+    <link>https://github.com/uid4oe/usefulwaves-releases</link>
+    <description>usefulwaves application updates</description>
+  <item><title>usefulwaves 0.1.13</title><description>Meetings keep recording when the screen locks or the display turns off. If macOS briefly interrupts the microphone, system audio continues. The microphone track may have a gap. Putting the Mac to sleep still suspends recording. macOS may ask for system audio access during your first meeting after updating.
+
+Older recordings no longer show another meeting’s progress card. Home and the active meeting keep their recording controls.
+
+Trash now protects recordings and Thinking Sets with unsaved edits from permanent deletion. Full-size screenshot previews match the workspace theme.
+</description><pubDate>Thu, 17 Dec 2026 22:08:29 +0100</pubDate><sparkle:version>66</sparkle:version><sparkle:shortVersionString>0.1.13</sparkle:shortVersionString><sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion><sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements><enclosure url="https://github.com/uid4oe/usefulwaves-releases/releases/download/v0.1.13/usefulwaves-0.1.13.dmg" length="7708241" type="application/octet-stream" sparkle:edSignature="n/xzhl5ZrnH0y5VkzM1VU0oCZn2HXS0bE8TDp+ON8RRI3ydjPBZm8jO3cGNA+n5ZtTJ9zHnDcC8qpeRC9kaOBQ=="></enclosure></item></channel>
+</rss><!-- sparkle-signatures:
+edSignature: Vti5h4A/u08RAJzwzsBgdNSg84V1ZP5VL+yhpC48J0aun51jChhJQzC3oew7yb2hnvc5fCbN78QBsVQVSh6WBw==
+length: 1800
+-->
