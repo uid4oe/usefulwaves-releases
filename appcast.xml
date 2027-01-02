@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+  <channel>
+    <title>usefulwaves updates</title>
+    <link>https://github.com/uid4oe/usefulwaves-releases</link>
+    <description>usefulwaves application updates</description>
+  <item><title>usefulwaves 0.2.0</title><description>Speech &amp; Workspace
+- Restore Parakeet v2 as a selectable on-device English speech model alongside Parakeet Ultra, Parakeet Redux, and Apple Speech.
+- Increase spacing between hovered and active sidebar navigation rows across dark and light appearances.
+
+AI Connections
+- Remove Ollama and xAI from AI connections while keeping Claude Code, Codex, and Antigravity CLI logins, OpenAI, Anthropic, Google Gemini, OpenRouter, custom OpenAI-compatible endpoints, and Apple Intelligence.
+- Keep CLI connection verification calm on Testing model without flashing a transient macOS access banner under Subscription login ready.
+
+Clean Baseline
+- Remove retired settings, legacy compatibility shims, and obsolete brief preparation remnants to establish a clean v0.2.0 baseline.</description><pubDate>Sat, 02 Jan 2027 13:54:04 +0100</pubDate><sparkle:version>80</sparkle:version><sparkle:shortVersionString>0.2.0</sparkle:shortVersionString><sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion><sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements><enclosure url="https://github.com/uid4oe/usefulwaves-releases/releases/download/v0.2.0/usefulwaves-0.2.0.dmg" length="7091432" type="application/octet-stream" sparkle:edSignature="lhCDL/LeL+HFnXJULempjrZPWkHd6fHl5V5FqiPR0VZhlNxfO9KwYkFdGB9JPuy+jvr1RF5dJJsZbMvW7qUhCA=="></enclosure></item></channel>
+</rss><!-- sparkle-signatures:
+edSignature: fzeKYmU3h0YyTrLw7z+kr+HoR5NlXErbzRY7n0fL5Xk1UIkub3fyBYcJ+3bSPfkD9pBjBJHUhZ5R+x6QofVHAQ==
+length: 1982
+-->
